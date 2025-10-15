@@ -1,0 +1,9 @@
+.inputlabel{
+    margin:20px;
+    
+}
+input::placeholder{
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}

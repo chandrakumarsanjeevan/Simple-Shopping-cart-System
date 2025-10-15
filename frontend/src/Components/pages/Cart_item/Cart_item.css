@@ -1,0 +1,28 @@
+.maindiv{
+    background-color: rgba(0, 0, 0, 0.31);
+    height:430px;
+    width:500px;
+    border-radius:50px;
+    border-color:rgba(5, 37, 181, 0.31);
+    display:flex;
+    border:solid 1px;
+    justify-content:center;
+    align-items:center;
+
+}
+.maindiv h2{
+   margin-top:-10px;
+   margin-bottom:70px
+}
+.maindiv select{
+    width:300px;
+    height:50px;
+    background-color: rgba(0, 0, 0, 0.69);
+    color:white;
+    border-radius:25px;
+}
+.maindiv select option {
+  background: rgba(14, 32, 109, 0.61); /* bluish translucent background */
+  color: white;
+  border-radius: 10px;
+}
